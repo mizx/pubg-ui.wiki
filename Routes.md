@@ -1,4 +1,7 @@
-- / - Home
+- / - Root route, will redirect to main (or splash screen if it exists)
+- /auth - Authentication screen (unless we can authenticate async in the background)
+- /splash - Splash screen
+- /main - Main menu
 - /play - Pick first-person/third-person, solo/duo/quad, and matchmake
 - /social - Friends (invites)
 - /options - Adjust options/UI settings
